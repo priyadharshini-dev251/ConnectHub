@@ -1,30 +1,29 @@
 # ConnectHub
 
-A Social Media Web Application built using Django.
+A social media web application built using Django.
 
 ## Features
 
-- User Registration
-- Login & Logout
-- User Profile
+- User Registration & Login
 - Create Posts
-- Like & Unlike Posts
-- Comments
+- Like Posts
+- Comment on Posts
 - Follow Users
-- Followers & Following Count
-- Responsive Bootstrap UI
-- Django Admin
+- Bootstrap Responsive UI
 
 ## Technologies Used
 
 - Python
 - Django
 - HTML
+- CSS
 - Bootstrap
 - SQLite
-- Git
-- GitHub
 
-## Developed By
+## GitHub Repository
 
-Priya Dharshini
+https://github.com/priyadharshini-dev251/ConnectHub
+
+## Live Demo
+
+https://Hainika.pythonanywhere.com
